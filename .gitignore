@@ -1,0 +1,18 @@
+# Media files
+*.mp4
+*.mkv
+*.avi
+*.mov
+*.wmv
+*.flv
+*.webm
+*.mp3
+*.wav
+*.flac
+*.aac
+*.ogg
+*.m4a
+
+# Media directories
+preroll/
+Dungeon Crawler Carl Ringtones/
